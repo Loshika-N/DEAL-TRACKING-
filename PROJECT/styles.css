@@ -1,0 +1,199 @@
+/* --------- GENERAL PAGE STYLING --------- */
+body {
+    background-color: #eef2f7;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-bottom: 20px;
+}
+
+h1, h2, h3, h4 {
+    font-weight: bold;
+}
+
+.section-heading {
+    border-left: 6px solid #0d6efd;
+    padding-left: 12px;
+    margin-bottom: 25px;
+}
+
+/* --------- NAVBAR --------- */
+.navbar {
+    background-color: #0d6efd;
+}
+
+.navbar-brand, .nav-link {
+    color: #ffffff !important;
+}
+
+.nav-link:hover {
+    opacity: 0.8;
+}
+
+/* --------- DASHBOARD CARDS --------- */
+.dashboard-card {
+    padding: 25px;
+    border-radius: 15px;
+    color: white;
+    text-align: center;
+    box-shadow: 0px 6px 15px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+}
+
+.card-open { 
+    background-color: #ffc107; 
+    color: #000; 
+}
+
+.card-won { 
+    background-color: #198754; 
+}
+
+.card-lost { 
+    background-color: #dc3545; 
+}
+
+.dashboard-card h2 {
+    font-size: 42px;
+    margin: 10px 0;
+}
+
+.dashboard-card h4 {
+    margin-bottom: 10px;
+}
+
+/* --------- TABLE STYLING --------- */
+.table-responsive {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+table {
+    background-color: #ffffff;
+    margin-bottom: 0;
+}
+
+th {
+    background-color: #0d6efd;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px !important;
+    font-weight: 600;
+}
+
+td {
+    text-align: center;
+    vertical-align: middle;
+    padding: 15px !important;
+}
+
+tr:hover {
+    background-color: #f8f9fa;
+}
+
+/* --------- STATUS LABELS --------- */
+.status {
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-weight: bold;
+    display: inline-block;
+    min-width: 70px;
+}
+
+.status-open { 
+    background-color: #ffc107; 
+    color: #000; 
+}
+
+.status-won { 
+    background-color: #198754; 
+    color: #fff; 
+}
+
+.status-lost { 
+    background-color: #dc3545; 
+    color: #fff; 
+}
+
+/* --------- BUTTONS --------- */
+.btn-action {
+    padding: 5px 10px;
+    margin: 0 3px;
+    font-size: 14px;
+}
+
+/* --------- FORM SECTION --------- */
+.form-box {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 6px 15px rgba(0,0,0,0.15);
+}
+
+.form-control, .form-select {
+    padding: 10px;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+}
+
+/* --------- PROGRESS BAR --------- */
+.progress {
+    height: 10px;
+    border-radius: 5px;
+    margin-top: 5px;
+}
+
+/* --------- FOOTER --------- */
+footer {
+    background-color: #0d6efd;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    margin-top: 50px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+/* --------- TOAST NOTIFICATION --------- */
+.toast-container {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1050;
+}
+
+.toast {
+    min-width: 250px;
+    box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.15);
+}
+
+/* --------- DELETE CONFIRMATION MODAL --------- */
+.modal-backdrop {
+    z-index: 1040;
+}
+
+.modal-content {
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.15);
+}
+
+.modal-header {
+    background-color: #0d6efd;
+    color: white;
+    border-radius: 12px 12px 0 0;
+}
+
+.modal-header .btn-close {
+    filter: invert(1);
+}
